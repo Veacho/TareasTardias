@@ -1,32 +1,28 @@
-# Logrono Imprescindible
+# Buscador de Albums
 
-Aplicacion Android en Kotlin con Jetpack Compose basada en la idea del codelab "My City".
+Aplicacion Android en Kotlin con Jetpack Compose para buscar albums en la API de iTunes.
 
 ## Contenido
 
-- Categorias de recomendaciones sobre Logrono.
-- Lista de lugares y actividades por categoria.
-- Pantalla de detalle para cada recomendacion.
-- Diseno adaptable:
-  - movil: navegacion por pantallas
-  - pantalla ancha: lista y detalle simultaneos
+- Pantalla inicial para introducir el termino de busqueda.
+- Pantalla de resultados con lista de albums, portada e informacion principal.
+- Navegacion entre pantallas con Navigation Compose.
+- Top App Bar con boton Up solo en la segunda pantalla.
+- Estado gestionado desde un `ViewModel` con flujo unidireccional de datos.
+- Capas separadas en `data`, `model` y `ui`.
 
 ## Tecnologias
 
 - Kotlin
 - Jetpack Compose
 - Navigation Compose
-- Material 3
 - ViewModel
+- Retrofit
+- Kotlinx Serialization
+- Coil
 
 ## Compilacion
-
-El proyecto compila con:
 
 ```powershell
 .\gradlew.bat assembleDebug
 ```
-
-APK generado:
-
-`app/build/outputs/apk/debug/app-debug.apk`

@@ -6,7 +6,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
-import com.example.logronocityguide.ui.LogronoCityGuideApp
+import com.example.logronocityguide.ui.AlbumSearchApp
 import com.example.logronocityguide.ui.theme.LogronoCityGuideTheme
 
 class MainActivity : ComponentActivity() {
@@ -16,7 +16,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             LogronoCityGuideTheme {
                 Surface(modifier = Modifier) {
-                    LogronoCityGuideApp()
+                    AlbumSearchApp()
                 }
             }
         }
